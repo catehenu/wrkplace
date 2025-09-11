@@ -3,6 +3,7 @@ from pydantic import BaseModel
 from typing import Optional, List , Dict
 from fastapi.params import Body
 
+
 router = APIRouter(
     prefix='/blog',
     tags=['blog']
@@ -59,3 +60,4 @@ def create_comment(blog: BlogModel, id: int,
 
 def required_functionality():
      return {'mesaage': 'learning fastAPI is important'}
+
