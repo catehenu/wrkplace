@@ -1,4 +1,4 @@
-from schemas import UserBase, UserDisplay
+from backend.schemas import UserBase, UserDisplay
 from fastapi import APIRouter, Depends
 from sqlalchemy.orm import  Session
 from db.database import get_db

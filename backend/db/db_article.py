@@ -1,6 +1,6 @@
 from sqlalchemy.orm.session import Session
 from db.models import DbArticle  
-from schemas import ArticleBase
+from backend.schemas import ArticleBase
 
 def create_article(db: Session, request: ArticleBase):
     new_article = DbArticle(

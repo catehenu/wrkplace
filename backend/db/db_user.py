@@ -1,5 +1,5 @@
 from sqlalchemy.orm.session import Session
-from schemas import UserBase
+from backend.schemas import UserBase
 from db.models import DbUser
 from db.hash import Hash  # Corrected import
 
